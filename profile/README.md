@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://iofabrik.com/"><img src="https://avatars.githubusercontent.com/u/258942474?v=4&amp;s=160" alt="IOFabrik website" width="96" height="96"></a>
+</p>
+
 <h1 align="center">IOFabrik</h1>
 <p align="center"><strong>Git for industrial automation</strong></p>
 <p align="center">
