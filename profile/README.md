@@ -1,37 +1,24 @@
-<div align="center">
+<h1 align="center">IOFabrik</h1>
+<p align="center"><strong>Git for industrial automation</strong></p>
+<p align="center">
+  <a href="https://iofabrik.com/docs/getting-started/installation/"><strong>Get started on Windows</strong></a>
+  · <a href="https://iofabrik.com/docs/">Documentation</a>
+  · <a href="https://github.com/IOFabrik/IOFabrik-CE">Source code</a>
+  · <a href="https://github.com/orgs/IOFabrik/discussions">Discussions</a>
+</p>
 
-## Industrial version control without another infrastructure silo.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://iofabrik.com/img/diff-screenshot-dark.png">
+  <img src="https://iofabrik.com/img/diff-screenshot-light.png" alt="IOFabrik highlights added and removed instructions in a Logix Designer ladder rung.">
+</picture>
 
-#### A shared source of truth for a modern organization
-Store all your control panel backups - PLC, Panel Drawings & device configurations in a single repository.
-Vendor-agnostic, zero-setup, no lock-in. 
+## IOFabrik Community Edition
 
-<br/>
+A desktop Git client for PLC and HMI projects. Save project revisions locally, compare Logix Designer ladder logic and electrical drawing PDFs, and sync changes with your team on GitHub.
 
-> **Collaborate | Visual Diff (PLC, PDF) | Merge | Roll back**
+Community Edition is free to use under the [IOFabrik Desktop Sustainable Use License](https://github.com/IOFabrik/IOFabrik-CE/blob/main/License.md).
 
-> 
+## Logix Designer tools
 
-<br/>
-
-<a href="https://controlzebra.com/docs/"><strong>Get Started</strong></a> &nbsp;·&nbsp;
-<a href="#-vendor-support"><strong>Supported Vendors</strong></a> &nbsp;·&nbsp;
-<a href="https://github.com/orgs/ControlZebra/discussions"><strong>Community</strong></a> &nbsp;·&nbsp;
-<a href="https://controlzebra.com"><strong>Download</strong></a>
-
-<br/><br/>
-
-**Download, Install & Run — it's free.**
-
-
-<img src="https://img.shields.io/badge/platform-Windows-0366d6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform" />
-<img src="https://img.shields.io/badge/status-early%20development-orange?style=for-the-badge" alt="Status" />
-
-<br/>
-
-
-</div>
-
-
-
-
+- [L5X schemas](https://github.com/IOFabrik/l5x-schema) for validating Rockwell Automation Logix Designer exports.
+- [Logix Designer VCS custom tools](https://github.com/IOFabrik/ra-logix-designer-vcs-custom-tools) for splitting `.L5X` files into XML and text that you can review in Git.
